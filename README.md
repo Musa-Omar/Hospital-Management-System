@@ -32,8 +32,6 @@ Features appointment booking, billing, prescriptions, and SFML GUI.
 - SFML GUI: Blue/White hospital themed interface
 - File persistence: All data saved in .txt files
 
-## GitHub Repository
-[Paste your GitHub link here after uploading]
 
 ## Classes Implemented
 - Person (abstract base)
